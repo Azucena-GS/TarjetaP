@@ -1,0 +1,60 @@
+/* Estilos completos de la tarjeta */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #53a79b 0%, #d85a95 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.tarjeta {
+    background-color: rgb(236, 182, 232);
+    width: 350px;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.nombre {
+    color: #b8567e;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #b98dec;
+    padding-bottom: 15px;
+}
+
+.titulo {
+    color: #7f8c8d;
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.descripcion {
+    color: #34495e;
+    text-align: justify;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.contacto {
+    background-color: #c5d6e7;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #b98dec;
+}
+
+.contacto p {
+    margin: 10px 0;
+    color: #2c3e50;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
